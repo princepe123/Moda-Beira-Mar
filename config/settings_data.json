@@ -1,0 +1,32 @@
+{
+  "current": {
+    "nome_loja": "Moda à Beira-Mar",
+    "logo_nome": "à Beira-Mar",
+    "slogan": "Moda feminina e acessórios à beira-mar — compra online e recebe em casa ou retira na loja física",
+    "manifesto": "Moda feminina à beira-mar: simples, intemporal e feita para durar.",
+    "introducao": "A Moda à Beira-Mar é uma loja física no Seixal, Setúbal. Aqui encontras roupa, acessórios e peças para mulher — todos de boa qualidade.",
+    "whatsapp": "351000000000",
+    "email": "contato@modabeiramar.pt",
+    "instagram": "@modabeiramar",
+    "endereco": "Terminal",
+    "cep": "00000-000",
+    "plus_code": "JWW3+XP Seixal",
+    "cidade": "Seixal, Setúbal",
+    "horario": "Seg a Sex: 9h às 19h · Sáb: 9h às 14h",
+    "paypal": "",
+    "mbway": "",
+    "iban": "",
+    "formas_pagamento": "PayPal, MB WAY, cartão de crédito/débito, transferência bancária ou dinheiro na loja",
+    "taxa_entrega": 15,
+    "entrega_gratis_acima_de": 100,
+    "sinal_minimo": 0.1,
+    "prazo_retirada_dias": 3,
+    "nota_sinal": "Para levantar na loja física é obrigatório pagar um sinal de 10% do valor total da encomenda, para garantir a reserva. Tens 3 dias úteis para levantar; passado esse prazo, o pedido é cancelado.",
+    "nota_aceite": "Encomenda aceite! Podes ir levantar o produto na loja a partir de {data}.",
+    "nota_saldo": "Se passares do prazo de levantamento, a encomenda é cancelada e o valor pago volta como saldo da loja — não é devolvido ao banco nem ao método de pagamento — e podes usar esse saldo para comprar outra coisa no futuro.",
+    "cor_primaria": "#0d3b66",
+    "cor_destaque": "#c9973f",
+    "cor_whatsapp": "#25d366",
+    "cor_fundo": "#fdfbf7"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "general": {
+    "search": { "placeholder": "Pesquisar produto..." },
+    "meta": { "tags": "Etiquetas" },
+    "cart": { "title": "O teu carrinho" }
+  },
+  "templates": {
+    "404": { "title": "Página não encontrada" },
+    "page": { "title": "Página" }
+  }
+}

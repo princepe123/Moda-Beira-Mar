@@ -1,0 +1,7 @@
+{
+  "name": "Página de produto",
+  "sections": {
+    "main": { "type": "main-product" }
+  },
+  "order": ["main"]
+}

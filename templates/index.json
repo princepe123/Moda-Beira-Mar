@@ -1,0 +1,7 @@
+{
+  "name": "Início",
+  "sections": {
+    "main": { "type": "main-index" }
+  },
+  "order": ["main"]
+}
