@@ -1,0 +1,66 @@
+{% assign fotos_base = 'logo.jpg' | asset_url | split: 'logo.jpg' | first | append: 'fotos/' %}
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ settings.slogan }}">
+  <title>{% if template.name == 'index' %}{{ settings.nome_loja }} — Roupas e acessórios{% else %}{{ page_title }} · {{ settings.nome_loja }}{% endif %}</title>
+  {{ 'style.css' | asset_url | stylesheet_tag }}
+  <link rel="icon" type="image/png" href="{{ 'logo.jpg' | asset_url }}">
+  {{ content_for_header }}
+  <script>
+    const CONFIG = {
+      nomeLoja: {{ settings.nome_loja | json }},
+      logoNome: {{ settings.logo_nome | json }},
+      slogan: {{ settings.slogan | json }},
+      manifesto: {{ settings.manifesto | json }},
+      introducao: {{ settings.introducao | json }},
+      heroFoto: {{ settings.hero_foto | image_url: width: 1600 | json }},
+      whatsapp: {{ settings.whatsapp | json }},
+      paypal: {{ settings.paypal | json }},
+      mbway: {{ settings.mbway | json }},
+      iban: {{ settings.iban | json }},
+      endereco: {{ settings.endereco | json }},
+      cep: {{ settings.cep | json }},
+      plusCode: {{ settings.plus_code | json }},
+      cidade: {{ settings.cidade | json }},
+      horario: {{ settings.horario | json }},
+      email: {{ settings.email | json }},
+      instagram: {{ settings.instagram | json }},
+      corPrimaria: {{ settings.cor_primaria | json }},
+      corDestaque: {{ settings.cor_destaque | json }},
+      corWhatsApp: {{ settings.cor_whatsapp | json }},
+      corFundo: {{ settings.cor_fundo | json }},
+      imagemFundo: "",
+      logo: {{ settings.logo | image_url: width: 400 | json }},
+      fotosBase: {{ fotos_base | json }},
+      taxaEntrega: {{ settings.taxa_entrega | json }},
+      entregaGratisAcimaDe: {{ settings.entrega_gratis_acima_de | json }},
+      formasPagamento: {{ settings.formas_pagamento | json }},
+      notaSinal: {{ settings.nota_sinal | json }},
+      sinalMinimo: {{ settings.sinal_minimo | json }},
+      prazoRetiradaDiasUteis: {{ settings.prazo_retirada_dias | json }},
+      notaAceite: {{ settings.nota_aceite | json }},
+      notaSaldo: {{ settings.nota_saldo | json }}
+    };
+    const R = {
+      home: {{ routes.root_url | json }},
+      produto: "/pages/produto?id=",
+      carrinho: {{ routes.cart_url | json }},
+      loja: "/pages/nossa-loja"
+    };
+  </script>
+</head>
+<body>
+  <div id="cabecalho"></div>
+
+  {{ content_for_layout }}
+
+  <div id="rodape"></div>
+  {% render 'whatsapp-button' %}
+
+  <script src="{{ 'produtos.js' | asset_url }}" defer></script>
+  <script src="{{ 'app.js' | asset_url }}" defer></script>
+</body>
+</html>

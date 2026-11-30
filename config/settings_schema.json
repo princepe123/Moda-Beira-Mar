@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Dados da loja",
+    "settings": [
+      { "type": "text", "id": "nome_loja", "label": "Nome da loja", "default": "Moda à Beira-Mar" },
+      { "type": "text", "id": "logo_nome", "label": "Nome no logótipo", "default": "à Beira-Mar" },
+      { "type": "image_picker", "id": "logo", "label": "Logótipo" },
+      { "type": "image_picker", "id": "hero_foto", "label": "Foto do destaque (hero)" },
+      { "type": "textarea", "id": "slogan", "label": "Slogan", "default": "Roupas e acessórios à beira-mar — compra online e recebe em casa ou retira na loja física" },
+      { "type": "textarea", "id": "manifesto", "label": "Manifesto (hero)", "default": "Moda à beira-mar: simples, intemporal e feita para durar." },
+      { "type": "textarea", "id": "introducao", "label": "Introdução (hero)", "default": "A Moda à Beira-Mar é uma loja física no Seixal, Setúbal. Aqui no site encontra os produtos que temos disponíveis na loja e também outros produtos diversos — todos de boa qualidade." }
+    ]
+  },
+  {
+    "name": "Contactos",
+    "settings": [
+      { "type": "text", "id": "whatsapp", "label": "WhatsApp (código país + número, só dígitos)", "default": "351000000000" },
+      { "type": "text", "id": "email", "label": "E-mail", "default": "contato@modabeiramar.pt" },
+      { "type": "text", "id": "instagram", "label": "Instagram", "default": "@modabeiramar" },
+      { "type": "text", "id": "endereco", "label": "Morada (linha 1)", "default": "Terminal" },
+      { "type": "text", "id": "cep", "label": "CEP", "default": "00000-000" },
+      { "type": "text", "id": "plus_code", "label": "Plus Code (Google Maps)", "default": "JWW3+XP Seixal" },
+      { "type": "text", "id": "cidade", "label": "Cidade", "default": "Seixal, Setúbal" },
+      { "type": "text", "id": "horario", "label": "Horário", "default": "Seg a Sex: 9h às 19h · Sáb: 9h às 14h" }
+    ]
+  },
+  {
+    "name": "Pagamentos",
+    "settings": [
+      { "type": "text", "id": "paypal", "label": "PayPal (link PayPal.Me ou e-mail)" },
+      { "type": "text", "id": "mbway", "label": "MB WAY (número)" },
+      { "type": "text", "id": "iban", "label": "IBAN" },
+      { "type": "textarea", "id": "formas_pagamento", "label": "Formas de pagamento (texto)", "default": "PayPal, MB WAY, cartão de crédito/débito, transferência bancária ou dinheiro na loja" }
+    ]
+  },
+  {
+    "name": "Entregas e retiradas",
+    "settings": [
+      { "type": "range", "id": "taxa_entrega", "label": "Taxa de entrega (€)", "min": 0, "max": 50, "step": 0.5, "default": 15 },
+      { "type": "range", "id": "entrega_gratis_acima_de", "label": "Portes grátis acima de (€)", "min": 0, "max": 500, "step": 5, "default": 100 },
+      { "type": "range", "id": "sinal_minimo", "label": "Sinal para retirada na loja (fração)", "min": 0, "max": 1, "step": 0.05, "default": 0.1 },
+      { "type": "range", "id": "prazo_retirada_dias", "label": "Prazo de retirada (dias úteis)", "min": 1, "max": 14, "step": 1, "default": 3 },
+      { "type": "textarea", "id": "nota_sinal", "label": "Nota sobre o sinal", "default": "Para levantar na loja física é obrigatório pagar um sinal de 10% do valor total da encomenda, para garantir a reserva. Tens 3 dias úteis para levantar; passado esse prazo, o pedido é cancelado." },
+      { "type": "textarea", "id": "nota_aceite", "label": "Nota de encomenda aceite", "default": "Encomenda aceite! Podes ir levantar o produto na loja a partir de {data}." },
+      { "type": "textarea", "id": "nota_saldo", "label": "Nota de saldo em caso de cancelamento", "default": "Se passares do prazo de levantamento, a encomenda é cancelada e o valor pago volta como saldo da loja — não é devolvido ao banco nem ao método de pagamento — e podes usar esse saldo para comprar outra coisa no futuro." }
+    ]
+  },
+  {
+    "name": "Cores",
+    "settings": [
+      { "type": "color", "id": "cor_primaria", "label": "Cor primária", "default": "#0d3b66" },
+      { "type": "color", "id": "cor_destaque", "label": "Cor de destaque", "default": "#c9973f" },
+      { "type": "color", "id": "cor_whatsapp", "label": "Cor do WhatsApp", "default": "#25d366" },
+      { "type": "color", "id": "cor_fundo", "label": "Cor de fundo", "default": "#fdfbf7" }
+    ]
+  }
+]

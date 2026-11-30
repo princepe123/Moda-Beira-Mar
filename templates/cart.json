@@ -1,0 +1,7 @@
+{
+  "name": "Carrinho",
+  "sections": {
+    "main": { "type": "main-cart" }
+  },
+  "order": ["main"]
+}

@@ -1,0 +1,11 @@
+{
+  "general": {
+    "search": { "placeholder": "Search product..." },
+    "meta": { "tags": "Tags" },
+    "cart": { "title": "Your cart" }
+  },
+  "templates": {
+    "404": { "title": "Page not found" },
+    "page": { "title": "Page" }
+  }
+}
