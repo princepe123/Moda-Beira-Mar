@@ -6,9 +6,9 @@
       { "type": "text", "id": "logo_nome", "label": "Nome no logótipo", "default": "à Beira-Mar" },
       { "type": "image_picker", "id": "logo", "label": "Logótipo" },
       { "type": "image_picker", "id": "hero_foto", "label": "Foto do destaque (hero)" },
-      { "type": "textarea", "id": "slogan", "label": "Slogan", "default": "Roupas e acessórios à beira-mar — compra online e recebe em casa ou retira na loja física" },
-      { "type": "textarea", "id": "manifesto", "label": "Manifesto (hero)", "default": "Moda à beira-mar: simples, intemporal e feita para durar." },
-      { "type": "textarea", "id": "introducao", "label": "Introdução (hero)", "default": "A Moda à Beira-Mar é uma loja física no Seixal, Setúbal. Aqui no site encontra os produtos que temos disponíveis na loja e também outros produtos diversos — todos de boa qualidade." }
+      { "type": "textarea", "id": "slogan", "label": "Slogan", "default": "Moda feminina e acessórios à beira-mar — compra online e recebe em casa ou retira na loja física" },
+      { "type": "textarea", "id": "manifesto", "label": "Manifesto (hero)", "default": "Moda feminina à beira-mar: simples, intemporal e feita para durar." },
+      { "type": "textarea", "id": "introducao", "label": "Introdução (hero)", "default": "A Moda à Beira-Mar é uma loja física no Seixal, Setúbal. Aqui encontras roupa, acessórios e peças para mulher — todos de boa qualidade." }
     ]
   },
   {

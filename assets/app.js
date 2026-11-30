@@ -111,7 +111,7 @@ function aplicarCores() {
   r.setProperty("--whatsapp", CONFIG.corWhatsApp);
   r.setProperty("--fundo", CONFIG.corFundo || "#fdfbf7");
   if (CONFIG.imagemFundo) document.body.style.backgroundImage = `url("${CONFIG.imagemFundo}")`;
-  document.title = CONFIG.nomeLoja + " — Roupas e acessórios";
+  document.title = CONFIG.nomeLoja + " — Moda feminina e acessórios";
 }
 
 function renderizarCabecalho() {
@@ -123,11 +123,7 @@ function renderizarCabecalho() {
         <div class="menu-opcoes menu-topo" id="menu-opcoes">
           <button type="button" class="opcoes-btn btn-menu" id="btn-opcoes" aria-label="Menu">☰</button>
           <div class="opcoes-lista" id="lista-opcoes">
-            <a href="${R.home}?cat=Crianças#catalogo">Crianças</a>
-            <a href="${R.home}?cat=Mulher#catalogo">Mulher</a>
-            <a href="${R.home}?cat=Homem#catalogo">Homem</a>
-            <a href="${R.home}?cat=Praia#catalogo">Praia</a>
-            <a href="${R.home}?cat=Acessórios#catalogo">Acessórios</a>
+            ${[...new Set(produtos.map(p => p.categoria))].map(c => `<a href="${R.home}?cat=${c}#catalogo">${c}</a>`).join("")}
             <div class="opcoes-div"></div>
             <a href="${R.home}#catalogo">Produtos</a>
           </div>
@@ -155,7 +151,7 @@ function renderizarCabecalho() {
 function renderizarRodape() {
   const el = document.getElementById("rodape");
   if (!el) return;
-  const cats = ["Crianças", "Mulher", "Homem", "Praia", "Acessórios"];
+  const cats = [...new Set(produtos.map(p => p.categoria))];
   const pct = Math.round(CONFIG.sinalMinimo * 100);
   el.innerHTML = `
     <footer class="rodape">
@@ -384,7 +380,7 @@ function iniciarDetalhe() {
   const desconto = p.precoAntigo ? Math.round((1 - p.preco / p.precoAntigo) * 100) : 0;
   const tamanhos = p.tamanhos && p.tamanhos.length
     ? p.tamanhos
-    : (["Homem", "Mulher", "Crianças", "Casamento"].includes(p.categoria) ? ["XS", "S", "M", "L", "XL"] : null);
+    : (["Mulher", "Casamento"].includes(p.categoria) ? ["XS", "S", "M", "L", "XL"] : null);
   div.innerHTML = `
     <div class="detalhe">
       <div class="detalhe-img" style="background: linear-gradient(135deg, ${p.cor[0]}, ${p.cor[1]})">
